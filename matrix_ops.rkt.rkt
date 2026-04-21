@@ -1,10 +1,7 @@
 #lang scheme
 
-; Title      : CMPE326-HW3_14008175400SarperSakmak.rkt
+; Title      : matris_ops.rkt
 ; Author     : Sarper Sakmak
-; ID         : 14008175400
-; Course     : CMPE326 Concepts of Programming Languages
-; Homework   : Homework 3 - Image Processing
 ; Description:
 ;   - This assignment implements matrix operations in Scheme.
 ;   - A matrix is represented as a list of lists.
